@@ -334,5 +334,12 @@
   "cum_pct": 39.99,
   "win_pct": 71,
   "uptime_h": 24.0
+ },
+ {
+  "date": "2026-12-18",
+  "ret_pct": -0.24,
+  "cum_pct": 39.65,
+  "win_pct": 58,
+  "uptime_h": 24.0
  }
 ]
