@@ -7,30 +7,31 @@ coinmax는 비트코인 **스캘핑(초단타) 자동매매 프로그램**입니
 <!-- STATS:START -->
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%EC%96%B4%EC%A0%9C%20%EA%B0%80%EB%8F%99-24%EC%8B%9C%EA%B0%84-0e639c?style=for-the-badge" alt="어제 가동 24시간">
-  <img src="https://img.shields.io/badge/%EB%88%84%EC%A0%81%20%EC%88%98%EC%9D%B5%EB%A5%A0-%2B39.72%25-2ea043?style=for-the-badge" alt="누적 수익률 +39.72%">
+  <img src="https://img.shields.io/badge/%EC%96%B4%EC%A0%9C%20%EA%B0%80%EB%8F%99-12.5%EC%8B%9C%EA%B0%84-0e639c?style=for-the-badge" alt="어제 가동 12.5시간">
+  <img src="https://img.shields.io/badge/%EB%88%84%EC%A0%81%20%EC%88%98%EC%9D%B5%EB%A5%A0-%2B38.23%25-2ea043?style=for-the-badge" alt="누적 수익률 +38.23%">
   <img src="https://img.shields.io/badge/%EA%B8%B0%EB%A1%9D%20%EA%B3%B5%EA%B0%9C-2026--10--30%20%EB%B6%80%ED%84%B0-6e7681?style=for-the-badge" alt="기록 공개 2026-10-30 부터">
 </p>
 
 <p align="center"><img src="stats/equity.svg" alt="누적 수익률 그래프" width="100%"></p>
 
-### 일주일 수익률 (2026-12-23 기준)
+### 일주일 수익률 (2026-12-24 기준)
 
 | 날짜 | 수익률 | 익절 비율 | 가동 |
 |:---:|---:|:---:|:---:|
+| 12/23 | -1.07% 🔴 | 52% | 12.5h |
 | 12/22 | +0.47% 🟢 | 79% | 24h |
 | 12/21 | +0.30% 🟢 | 73% | 24h |
 | 12/20 | -0.86% 🔴 | 79% | 24h |
 | 12/19 | +0.15% 🟢 | 82% | 24h |
 | 12/18 | -0.24% 🔴 | 58% | 24h |
 | 12/17 | -0.38% 🔴 | 71% | 24h |
-| 12/16 | +0.45% 🟢 | 59% | 24h |
 
 <details>
 <summary><b>전체 기록 보기 (2026-10-30 기준)</b></summary>
 
 | 날짜 | 수익률 | 누적 | 익절 비율 | 가동 |
 |:---:|---:|---:|:---:|:---:|
+| 2026-12-23 | -1.07% 🔴 | +38.23% | 52% | 12.5h |
 | 2026-12-22 | +0.47% 🟢 | +39.72% | 79% | 24h |
 | 2026-12-21 | +0.30% 🟢 | +39.08% | 73% | 24h |
 | 2026-12-20 | -0.86% 🔴 | +38.66% | 79% | 24h |
